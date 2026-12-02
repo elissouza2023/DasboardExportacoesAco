@@ -34,16 +34,21 @@ Demonstrar competências em **Análise de Dados** , **Visualização** **e Infra
 ### 🏭 Contexto dos Dados
 - **Fonte oficial**: [Instituto Aço Brasil](https://www.acobrasil.org.br/site/estatistica-mensal)  
 - **Período coberto**: Janeiro/2013 a Outubro/2026 (atualizado mensalmente)  
-- **Granularidade**: Mensal (mil toneladas)  
+- **Granularidade**: Mensal (mil toneladas e indicadores percentuais).
 - **Principais indicadores**:
-  - Produção de aço bruto
-  - Vendas internas (domestic sales)
-  - Exportações (volume)
-  - Consumo aparente
-  - Importações (calculadas: consumo aparente - vendas internas)
+  - Produção de aço bruto;
+  - Produção de laminados planos e longos;
+  - Vendas internas ;
+  - Exportações (volume);
+  - mportações (volume);
+  - Consumo aparente;
+  - Penetração de importações;
   - Saldo comercial (exportações - importações)
+  - Taxa de conversão de laminados;
+  - Participação das exportações sobre a produção;
+  - Participação das vendas internas sobre a produção.
 
-Os dados são originalmente em formato XLS e processados para CSV limpo e otimizado.
+Os dados são originalmente disponibilizados em planilhas Excel (XLS/XLSX), passando por processos de tratamento, limpeza e organização antes de serem disponibilizados em arquivos CSV para utilização no dashboard.
 ---
 
 ### 🧱 Estrutura do Projeto
